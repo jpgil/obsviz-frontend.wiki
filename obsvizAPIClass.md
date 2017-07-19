@@ -13,13 +13,13 @@ The purpose of this class is to abstract communication with the datasource DB. A
 Given this query:
 ```javascript
 api = obsvizAPI();
-api.controller = almalogs_solrDB_mockup( 'http://localhost' );
+api.db_controller = almalogs_solrDB_mockup( 'http://localhost' );
 
 api.query = {
   'ts_start' : '2017-06-01T00:00:00.000',
   'ts_end'   : '2017-06-01T23:59:59.999',
   'band'     : '3',  // Specific to ALMA observations
-  'area' : [  // corners of a box in RA/Dec
+  'area' : [         // corners of a box in RA/Dec
     ('12:56:11.167', '-005.47.21.525'), 
     ('12:56:12.167', '-005.47.21.525'), 
     ('12:56:12.167', '-005.44.21.525'), 
@@ -31,10 +31,10 @@ api.query = {
 The following are the expected results when queried over the mock-up object.
 ```javascript
 console.log( api.count() );
-// { '22512' }
+// { 22512 }
 
 console.log( api.count( { by: 'antenna' } ) );
-// { 'DV01' : '12507', 'DV02' : '10005' }
+// { 'DV01' : 12507, 'DV02' : 10005 }
 ```
 
 
