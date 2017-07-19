@@ -9,17 +9,27 @@ The purpose of this class is to abstract communication with the datasource DB. A
 api = obsvizAPI()
 api.set_datasource("alma-logs-solrDB")
 
-result = api.query("
+result = api.query(
 { 'filters':
-    {'ts_start' : '2017-06-01T00:00:00.000',
+  {
+    'ts_start' : '2017-06-01T00:00:00.000',
     'ts_end'   : '2017-06-01T23:59:59.999',
-    'band'     : '3'},
+    'band'     : '3',
+    'area' : [
+      (12:56:11.167, -005.47.21.525), 
+      (12:56:12.167, -005.47.21.525), 
+      (12:56:12.167, -005.44.21.525), 
+      (12:56:11.167, -005.44.21.525)]
+  },
   'fields': [ 'antenna' ],
   'aggregation': 'count'
 }
-")
+)
+```
 
+```javascript
 console.log(result)
+{ '22512' }
 ```
 
 ### Main methods:
