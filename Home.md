@@ -2,6 +2,10 @@
 This set of tools requires obsviz-backend, otherwise use the obsvizAPI Mock Up to have sample date.
 
 *Note: I'm still creating the barebones for this library -- jpgil 2017-07-19*
+
+## Main classes
+[obsvizAPI]
+
 ## obsvizAPI
 The purpose of this class is to abstract communication with the datasource DB. Any visualization must read from this class and react to its output. For example:
 
