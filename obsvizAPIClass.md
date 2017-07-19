@@ -1,4 +1,10 @@
-The purpose of this class is to abstract communication with the datasource DB. Any visualization must read from this class and react to its output. For example:
+The purpose of this class is to abstract communication with the datasource DB. Any visualization must read from this class and react to its output. 
+
+# obsvizAPI examples
+
+## Bind to `alma-mockup` for testing
+## Bind to `alma-antenna-solr` database
+## Results examples
 
 ```javascript
 api = obsvizAPI()
@@ -26,6 +32,7 @@ result = api.query(
 console.log(result)
 { '22512' }
 ```
+
 
 # Main methods:
 
