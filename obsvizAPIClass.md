@@ -33,7 +33,7 @@ The following are the expected results when queried over the mock-up object.
 console.log( api.count() );
 // { 22512 }
 
-console.log( api.count( { by: 'antenna' } ) );
+console.log( api.count( { 'by': 'antenna' } ) );
 // { 'DV01' : 12507, 'DV02' : 10005 }
 ```
 
